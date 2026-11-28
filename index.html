@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>アカデミックサロン#02</title>
+<meta name="description" content="2026年12月5日（土）11:00–18:00、東海国立大学機構 Common Nexus にて開催。さまざまな分野の研究者・学生・社会人が集い、知見や研究内容を共有するカジュアルな交流イベントです。参加費無料・入退出自由。">
+<meta name="theme-color" content="#2d5a27">
+<meta name="robots" content="noindex, nofollow"><!-- 検索エンジンに載せない（URLを知っている人だけが見る招待状のため） -->
+<link rel="canonical" href="https://wanobo-my.github.io/academic-salon-02/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%232d5a27%22/><text y=%2250%%22 x=%2250%%22 font-size=%2260%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22%23a0853a%22>✦</text></svg>">
+
+<!-- OGP -->
+<meta property="og:title" content="Invitation:アカデミックサロン#02">
+<meta property="og:description" content="2026.12.5（土）11:00–18:00 ／ 東海国立大学機構 Common Nexus LOUNGE 1 ／ 参加費無料・入退出自由">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wanobo-my.github.io/academic-salon-02/">
+<meta property="og:site_name" content="アカデミックサロン#02">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://wanobo-my.github.io/academic-salon-02/og-image02.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Invitation 招待状 Academic Salon #02">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wanobo-my.github.io/academic-salon-02/og-image02.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --green-dark: #2d5a27;
+  --green-mid: #3d7a35;
+  --green-light: #e8f0e6;
+  --cream: #f7f4ee;
+  --cream-dark: #ede8dc;
+  --cream-border: #d8d0bc;
+  --gold: #a0853a;          /* 罫線・ドットなど装飾用 */
+  --gold-light: #d4b870;
+  --gold-pale: #f0e8cc;
+  --gold-text: #85692a;     /* クリーム地の小さな文字用（コントラスト 4.7:1） */
+  --gold-on-green: #dcc488; /* 緑地の小さな文字用 */
+  --text-dark: #1a1a14;
+  --text-mid: #3a3a2e;
+  --text-muted: #6b6b5c;    /* 4.9:1 */
+  --text-on-green: #b8c8b4;
+  --max-w: 560px;
+  --nav-h: 46px;
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+body {
+  font-family: 'Noto Serif JP', Georgia, serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* ─── PC SIDE DECORATION ─── */
+body::before, body::after {
+  content: '';
+  position: fixed; top: 0; bottom: 0;
+  width: calc((100vw - var(--max-w)) / 2 - 20px);
+  background: var(--cream);
+  z-index: 0; pointer-events: none;
+}
+body::before { left: 0; border-right: 1px solid var(--cream-border); }
+body::after  { right: 0; border-left: 1px solid var(--cream-border); }
+
+.side-ornament {
+  position: fixed; top: 0; bottom: 0;
+  width: calc((100vw - var(--max-w)) / 2 - 20px);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 40px; pointer-events: none; z-index: 1;
+}
+.side-ornament.left { left: 0; }
+.side-ornament.right { right: 0; }
+.side-ornament .orn-line {
+  width: 1px; flex: 1; max-height: 120px;
+  background: linear-gradient(to bottom, transparent, var(--cream-border), transparent);
+}
+.side-ornament .orn-text {
+  font-family: 'EB Garamond', serif;
+  font-size: 11px; letter-spacing: 0.25em;
+  color: var(--cream-border);
+  writing-mode: vertical-rl; text-orientation: mixed;
+}
+.side-ornament .orn-dot {
+  width: 4px; height: 4px; border-radius: 50%;
+  background: var(--cream-border);
+}
+
+/* ─── WRAPPER ─── */
+#wrapper {
+  position: relative; z-index: 2;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+/* ─── INVITATION SCREEN ─── */
+#invitation {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 3rem 2rem 6rem;
+  background: var(--green-dark);
+  position: relative; overflow: hidden;
+  isolation: isolate; /* フラップ（z-index:-1）を背景の上・文字の下に収める */
+  transition: opacity 0.8s ease, filter 0.8s ease, transform 0.8s ease;
+}
+#invitation.exiting {
+  opacity: 0; filter: blur(12px); transform: scale(1.04);
+  pointer-events: none;
+}
+
+.inv-top-rule {
+  width: 1px; height: 48px;
+  background: linear-gradient(to bottom, transparent, var(--gold));
+  margin: 0 auto 1.5rem;
+}
+.inv-label {
+  font-family: 'EB Garamond', serif;
+  font-size: 16px; letter-spacing: 0.35em;
+  color: var(--gold-light);
+  text-transform: uppercase;
+  margin: 0 -0.35em 1.5rem 0; /* 末尾の字間を打ち消して中央を揃える */
+}
+.inv-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 26px; font-weight: 500;
+  color: #f0ece0;
+  letter-spacing: 0.25em;
+  line-height: 1.4;
+  margin: 0 -0.25em 0.8rem 0;
+}
+.inv-title-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px; font-style: italic;
+  color: var(--gold-light);
+  letter-spacing: 0.12em;
+  margin-bottom: 2rem;
+}
+.inv-divider {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 auto 2.5rem; width: 180px;
+}
+.inv-divider span { flex: 1; height: 1px; background: var(--gold); opacity: 0.5; }
+.inv-divider i {
+  font-style: normal; color: var(--gold);
+  font-family: 'EB Garamond', serif; font-size: 14px;
+}
+.inv-welcome {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px; font-style: italic;
+  color: var(--text-on-green);
+  letter-spacing: 0.04em; line-height: 1.6;
+  margin: -1rem 0 2rem;
+}
+.inv-meta {
+  display: flex; gap: 1.25rem 2rem; justify-content: center;
+  flex-wrap: wrap; margin-bottom: 3rem;
+}
+.inv-meta-item { text-align: center; }
+.inv-meta dt {
+  font-family: 'EB Garamond', serif;
+  font-size: 11px; letter-spacing: 0.22em;
+  color: var(--gold-on-green); text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.inv-meta dd {
+  font-family: 'Cormorant Garamond', 'Noto Serif JP', serif;
+  color: #e8e0d0; font-size: 16px; font-weight: 500;
+  letter-spacing: 0.04em;
+  font-variant-numeric: lining-nums;
+}
+
+/* ─── 招待状をひらくボタン：封筒のフラップを留める箔押しシール ─── */
+.sticker-btn {
+  position: relative;
+  display: flex; flex-direction: column; align-items: center; gap: 16px;
+  margin-top: 1.5rem;
+  padding: 8px 24px 4px;
+  background: none; border: 0; color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.sticker-btn:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 6px; }
+
+/* フラップ：線は引かず、V字の縁が落とす薄い影だけで紙の重なりを表す。
+   先端はシールの中心（上余白8px＋シール半径52px）に置き、両端から一定の高さで始まる */
+.sticker-flap {
+  position: absolute; left: 50%; top: 60px; z-index: -1;
+  width: calc(min(100vw, 560px) + 40px); height: 1000px;
+  transform: translate(-50%, -100%);
+  pointer-events: none;
+  filter: drop-shadow(0 1px 1.5px rgba(8, 26, 6, 0.16)) drop-shadow(0 2px 5px rgba(8, 26, 6, 0.07));
+}
+.sticker-flap::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(180deg, #2d5a27 70%, #2e5c28 100%);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 96px), 50% 100%, 0 calc(100% - 96px));
+}
+
+/* シール本体：薄い金箔。影は背景の緑に寄せて馴染ませ、手で貼ったように少し傾ける */
+.sticker {
+  position: relative; display: block;
+  width: 104px; height: 104px;
+  border-radius: 50%; overflow: hidden;
+  background: linear-gradient(140deg, #f0e8b8 0%, #ddce8c 40%, #cbb76f 72%, #bfa860 100%);
+  box-shadow:
+    0 1px 2px rgba(10, 30, 8, 0.18),
+    0 6px 16px -6px rgba(10, 30, 8, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 1px rgba(90, 70, 20, 0.14);
+  transform: rotate(-8deg);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.sticker-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.sticker-hi { color: rgba(255, 250, 222, 0.8); }  /* 型押しの光側 */
+.sticker-lo { color: rgba(104, 80, 24, 0.62); }   /* 型押しの影側 */
+.sticker::after { /* 箔のツヤ：幅広く弱い光がゆっくり横切る */
+  content: '';
+  position: absolute; inset: -35%;
+  background: linear-gradient(115deg,
+    rgba(255, 255, 255, 0) 28%, rgba(255, 252, 236, 0.16) 42%,
+    rgba(255, 252, 236, 0.3) 50%, rgba(255, 252, 236, 0.16) 58%,
+    rgba(255, 255, 255, 0) 72%);
+  transform: translateX(-70%);
+  animation: stickerSheen 7s cubic-bezier(0.45, 0, 0.25, 1) 1.2s infinite;
+  pointer-events: none;
+}
+@keyframes stickerSheen {
+  0% { transform: translateX(-70%); }
+  32%, 100% { transform: translateX(70%); }
+}
+.sticker-label {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 14px; letter-spacing: 0.25em;
+  margin-right: -0.25em;
+  color: var(--gold-light);
+}
+.sticker-btn:hover .sticker, .sticker-btn:focus-visible .sticker {
+  transform: translateY(-1px) rotate(-8deg);
+  box-shadow:
+    0 2px 3px rgba(10, 30, 8, 0.16),
+    0 9px 20px -7px rgba(10, 30, 8, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 1px rgba(90, 70, 20, 0.14);
+}
+.sticker-btn:active .sticker { transform: rotate(-8deg) scale(0.97); }
+#invitation.exiting .sticker { /* 押すと、はがれるように浮いて回る */
+  transform: translateY(-10px) rotate(-17deg) scale(1.04);
+  box-shadow: 0 4px 6px rgba(10, 30, 8, 0.14), 0 18px 28px -8px rgba(10, 30, 8, 0.36);
+}
+
+.inv-bottom-rule {
+  width: 1px; height: 48px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  margin: 3rem auto 0;
+}
+
+/* ─── MAIN CONTENT ─── */
+#main {
+  display: none; opacity: 0;
+  filter: blur(16px);
+  transform: translateY(20px);
+  transition: opacity 0.9s ease 0.1s, filter 0.9s ease 0.1s, transform 0.9s ease 0.1s;
+  background: var(--cream);
+}
+#main.visible { display: block; }
+#main.revealed { opacity: 1; filter: none; transform: none; }
+#main:focus { outline: none; }
+
+/* ─── COVER（招待状を開いた内側のカード） ─── */
+.cover {
+  padding: 14px;
+}
+.cover-frame {
+  position: relative;
+  min-height: calc(100vh - 28px);
+  min-height: calc(100svh - 28px);
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 3.25rem 1.5rem 3rem;
+  border: 1px solid rgba(160, 133, 58, 0.6);
+  text-align: center;
+}
+.cover-frame::before { /* 内側の細い二重線 */
+  content: '';
+  position: absolute; inset: 5px;
+  border: 1px solid rgba(160, 133, 58, 0.25);
+  pointer-events: none;
+}
+.cover-orn { /* 枠線の上下中央に置く飾り */
+  position: absolute; left: 50%;
+  transform: translate(-50%, -50%);
+  top: 0;
+  padding: 0 10px;
+  background: var(--cream);
+  color: var(--gold);
+  font-family: 'EB Garamond', serif; font-size: 13px; line-height: 1;
+}
+.cover-orn.bottom { top: auto; bottom: 0; transform: translate(-50%, 50%); }
+
+.cover-label {
+  font-family: 'EB Garamond', serif;
+  font-size: 12px; letter-spacing: 0.32em;
+  color: var(--gold-text); text-transform: uppercase;
+  margin-right: -0.32em;
+  font-variant-numeric: lining-nums;
+}
+.cover-title {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 23px; font-weight: 500;
+  letter-spacing: 0.22em;
+  color: var(--text-dark);
+  line-height: 1.5;
+  margin: 0.9rem -0.22em 0 0;
+}
+.cover-rule { width: 40px; height: 1px; background: var(--gold); margin: 1.4rem auto 1.3rem; }
+.cover-meta {
+  font-size: 13.5px; line-height: 2;
+  color: var(--text-mid);
+  letter-spacing: 0.04em;
+}
+
+.toc {
+  width: 100%; max-width: 310px;
+  margin: 2.25rem auto 0;
+  text-align: left;
+}
+.toc-label {
+  font-family: 'EB Garamond', serif;
+  font-size: 11.5px; letter-spacing: 0.24em;
+  color: var(--gold-text); text-transform: uppercase;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid rgba(160, 133, 58, 0.35);
+}
+.toc a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center; column-gap: 12px;
+  padding: 0.85rem 0 0.95rem;
+  border-bottom: 1px solid var(--cream-dark);
+  color: inherit; text-decoration: none;
+}
+.toc a:last-child { border-bottom: none; }
+.toc-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 500; line-height: 1.3;
+  letter-spacing: 0.03em;
+  color: var(--green-dark);
+}
+.toc-desc {
+  grid-column: 1;
+  font-size: 12.5px; line-height: 1.7;
+  color: var(--text-mid);
+  word-break: auto-phrase;
+}
+.toc-arrow {
+  grid-column: 2; grid-row: 1 / span 2;
+  font-family: 'EB Garamond', serif;
+  color: var(--gold); font-size: 15px;
+  transition: transform 0.25s var(--ease);
+}
+.toc a:hover .toc-arrow, .toc a:focus-visible .toc-arrow { transform: translateX(3px); }
+
+/* ─── 固定バー（スクロールして表紙を過ぎると上から現れる） ─── */
+.main-nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  max-width: var(--max-w); margin: 0 auto;
+  height: calc(var(--nav-h) + env(safe-area-inset-top, 0px));
+  padding: env(safe-area-inset-top, 0px) max(1.25rem, env(safe-area-inset-right, 0px)) 0 max(1.25rem, env(safe-area-inset-left, 0px));
+  display: flex; justify-content: space-between; align-items: stretch;
+  /* すりガラス：微透過＋ぼかし。境目に線は引かず、ごく淡い影だけで浮かせる */
+  background: rgba(247, 244, 238, 0.56);
+  -webkit-backdrop-filter: blur(8px) saturate(1.3);
+  backdrop-filter: blur(8px) saturate(1.3);
+  box-shadow: 0 10px 24px -16px rgba(26, 26, 20, 0.18);
+  transform: translateY(-110%);
+  visibility: hidden; /* 隠れている間は影も出さない */
+  transition: transform 0.35s var(--ease), visibility 0s linear 0.35s;
+}
+.main-nav.show { transform: none; visibility: visible; transition-delay: 0s; }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .main-nav { background: rgba(247, 244, 238, 0.97); }
+}
+.nav-links { display: flex; }
+.main-nav a {
+  display: flex; align-items: center;
+  font-family: 'Noto Serif JP', serif;
+  font-size: 13px; letter-spacing: 0.08em;
+  color: var(--text-mid); text-decoration: none;
+  padding: 0 10px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.main-nav .nav-links a:last-child { padding-right: 0; }
+.main-nav a:hover, .main-nav a.active {
+  color: var(--green-dark); border-bottom-color: var(--gold);
+}
+.main-nav .nav-brand {
+  gap: 6px; padding: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px; letter-spacing: 0.04em;
+  color: var(--gold-text);
+}
+.main-nav .nav-brand:hover { border-bottom-color: transparent; }
+.nav-brand span { font-family: 'EB Garamond', serif; font-size: 12px; color: var(--gold); }
+.nav-brand i { font-style: italic; }
+
+/* section layout */
+.content-section {
+  --pad-x: 1.75rem;
+  padding: 3.5rem var(--pad-x);
+  border-bottom: 1px solid var(--cream-border);
+  scroll-margin-top: var(--nav-h);
+}
+.content-section:last-of-type { border-bottom: none; }
+
+.sec-header { margin-bottom: 2rem; }
+.sec-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px; font-weight: 500; color: var(--green-dark);
+  letter-spacing: 0.04em; line-height: 1.2;
+}
+.sec-title { /* 英字見出しの右隣に日本語を添える（ベースライン揃え） */
+  display: flex; flex-wrap: wrap;
+  align-items: baseline; gap: 4px 14px;
+}
+.sec-ja {
+  font-size: 12px; letter-spacing: 0.2em;
+  color: var(--gold-text);
+}
+.sec-rule {
+  width: 36px; height: 1px;
+  background: var(--gold); margin-top: 10px;
+}
+
+/* ─── INFORMATION ─── */
+.info-intro {
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--gold-pale);
+}
+.info-intro-title {
+  font-size: 20px; font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.05em;
+}
+.info-intro-text {
+  font-size: 14.5px; line-height: 1.9;
+  color: var(--text-mid);
+}
+
+.discord-block {
+  margin-top: 1.25rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--gold-pale);
+  display: flex; flex-wrap: wrap;
+  align-items: center; gap: 1rem;
+}
+.discord-note {
+  font-size: 12.5px; color: var(--text-muted);
+  line-height: 1.75; letter-spacing: 0.02em;
+  flex: 1; min-width: 180px;
+}
+.btn-discord {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--cream-border);
+  background: transparent; color: var(--text-muted);
+  padding: 8px 14px;
+  font-family: 'Noto Serif JP', serif; font-size: 12.5px;
+  letter-spacing: 0.05em; border-radius: 1px;
+  transition: all 0.25s ease; text-decoration: none;
+  flex-shrink: 0;
+}
+.btn-discord:hover {
+  border-color: var(--green-dark);
+  color: var(--green-dark);
+  background: var(--green-light);
+}
+.btn-discord svg { width: 14px; height: 14px; flex-shrink: 0; }
+
+.info-list { margin: 0; }
+.info-row {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--cream-dark);
+  display: grid; grid-template-columns: 80px 1fr;
+  gap: 0 1rem; align-items: start;
+}
+.info-row:last-child { border-bottom: none; }
+.info-key {
+  font-family: 'EB Garamond', serif;
+  font-size: 11.5px; letter-spacing: 0.18em;
+  color: var(--gold-text); text-transform: uppercase;
+  padding-top: 4px;
+}
+.info-val { font-size: 15px; line-height: 1.8; color: var(--text-dark); }
+.info-sub { font-size: 12.5px; color: var(--text-muted); margin-top: 2px; line-height: 1.7; }
+
+.cal-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.cal-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--green-dark); color: #eef2ea;
+  border: 1px solid var(--green-dark);
+  padding: 8px 16px; cursor: pointer;
+  font-family: 'Noto Serif JP', serif; font-size: 12.5px;
+  letter-spacing: 0.05em; border-radius: 1px;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.cal-btn:hover { background: var(--green-mid); border-color: var(--green-mid); }
+.cal-btn.outline { background: transparent; color: var(--green-dark); }
+.cal-btn.outline:hover { background: var(--green-light); color: var(--green-dark); border-color: var(--green-dark); }
+.cal-btn svg { width: 13px; height: 13px; flex-shrink: 0; }
+
+/* ─── PROGRAM ─── */
+.prog-legend {
+  display: flex; gap: 0.5rem 1.25rem; flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+  list-style: none;
+}
+.prog-legend li {
+  display: flex; align-items: center; gap: 6px;
+  font-family: 'EB Garamond', serif;
+  font-size: 12.5px; color: var(--text-muted); letter-spacing: 0.04em;
+}
+.ldot {
+  width: 8px; height: 8px; border-radius: 50%;
+  display: inline-block; flex-shrink: 0;
+}
+
+.prog-list { list-style: none; }
+.prog-item {
+  display: grid;
+  grid-template-columns: 46px 3px 1fr;
+  gap: 0 12px;
+  padding: 11px 0;
+  border-bottom: 1px solid #eae6de;
+  align-items: stretch;
+  position: relative;
+  transition: background 0.3s;
+}
+.prog-item:last-child { border-bottom: none; }
+.prog-time {
+  font-family: 'EB Garamond', serif;
+  font-size: 14px; color: var(--text-muted);
+  font-variant-numeric: lining-nums tabular-nums;
+  padding-top: 2px;
+}
+.prog-bar { border-radius: 2px; }
+.prog-bar.event      { background: var(--green-dark); }
+.prog-bar.talk       { background: var(--green-mid); }
+.prog-bar.roundtable { background: var(--gold-light); }
+.prog-bar.closing    { background: var(--gold); }
+.prog-bar.break      { background: var(--cream-dark); }
+.prog-bar.none       { background: transparent; }
+
+.prog-body { padding: 1px 0; min-width: 0; }
+.prog-head {
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 3px;
+}
+.prog-head:empty { display: none; }
+.prog-type-tag {
+  font-family: 'EB Garamond', serif;
+  font-size: 11px; letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-variant-numeric: lining-nums;
+}
+.prog-type-tag.event      { color: var(--green-dark); }
+.prog-type-tag.talk       { color: var(--green-mid); }
+.prog-type-tag.roundtable { color: var(--gold-text); }
+.prog-type-tag.closing    { color: var(--gold-text); }
+.prog-type-tag.break      { color: var(--text-muted); }
+
+.prog-title-t {
+  font-size: 14.5px; line-height: 1.6; color: var(--text-dark);
+  font-weight: 400;
+}
+.prog-subtitle {
+  font-size: 12.5px; line-height: 1.6; color: var(--text-mid);
+  margin-top: 1px;
+}
+.prog-spk {
+  font-size: 12px; color: var(--text-muted); line-height: 1.6;
+  margin-top: 4px;
+}
+.spk-aff { display: inline-block; } /* 所属は途中で折り返さず、まとめて次の行へ */
+/* 日本語を文節単位で改行し、行末の1文字残りを防ぐ（対応ブラウザのみ） */
+.prog-title-t, .prog-subtitle, .spk-aff, .info-intro-text, .discord-note, .info-sub, .venue-addr {
+  word-break: auto-phrase;
+  text-wrap: pretty;
+}
+.prog-item.minor .prog-title-t { color: var(--text-mid); font-size: 14px; }
+
+/* 当日の進行中セッション */
+.prog-item.is-now { isolation: isolate; }
+.prog-item.is-now::before { /* 余白を越えてカラム（スマホでは画面）の左端からハイライト */
+  content: '';
+  position: absolute; top: 0; bottom: 0;
+  left: calc(-1 * var(--pad-x)); right: calc(-1 * var(--pad-x));
+  background: linear-gradient(to right, var(--gold-pale) 0%, rgba(240, 232, 204, 0.7) 40%, rgba(240, 232, 204, 0) 100%);
+  z-index: -1;
+}
+.now-badge {
+  display: inline-block;
+  font-family: 'EB Garamond', serif;
+  font-size: 10px; letter-spacing: 0.18em;
+  color: #fff; background: var(--gold-text);
+  padding: 1px 6px 0;
+  border-radius: 1px;
+}
+.prog-item.is-now .prog-head { display: flex; }
+.prog-note {
+  font-size: 12px; color: var(--text-muted);
+  margin-top: 1.25rem; line-height: 1.7;
+}
+
+/* ─── ACCESS ─── */
+.map-embed {
+  width: 100%;
+  height: 240px;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--cream-border);
+  background: var(--cream-dark);
+  overflow: hidden;
+}
+.map-embed iframe {
+  width: 100%; height: 100%; border: 0; display: block;
+  filter: grayscale(100%) sepia(50%) contrast(85%) brightness(95%);
+}
+.venue-name {
+  font-family: 'Cormorant Garamond', 'Noto Serif JP', serif;
+  font-size: 19px; font-weight: 500; color: var(--text-dark);
+  line-height: 1.5; margin-bottom: 6px;
+  font-variant-numeric: lining-nums;
+}
+.venue-addr {
+  font-size: 13px; color: var(--text-muted); line-height: 1.8;
+  margin-bottom: 1rem;
+}
+.access-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--green-dark); color: var(--green-dark);
+  background: none; padding: 8px 16px;
+  font-family: 'EB Garamond', 'Noto Serif JP', serif; font-size: 14px;
+  letter-spacing: 0.06em; text-decoration: none;
+  transition: background 0.2s;
+}
+.access-link:hover { background: var(--green-light); }
+
+.transport-section { margin-top: 1.5rem; }
+.transport-label {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 12px; letter-spacing: 0.12em;
+  color: var(--gold-text); margin-bottom: 6px;
+}
+.transport-item { font-size: 13.5px; color: var(--text-mid); line-height: 1.9; }
+
+/* ─── FOOTER ─── */
+footer {
+  text-align: center;
+  padding: 3rem 1.5rem calc(3.5rem + env(safe-area-inset-bottom));
+  background: var(--green-dark);
+}
+.footer-logo {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 15px; color: var(--gold-light);
+  letter-spacing: 0.12em; margin-bottom: 6px;
+}
+.footer-rule {
+  width: 36px; height: 1px;
+  background: var(--gold); opacity: 0.5;
+  margin: 1rem auto;
+}
+.footer-archive {
+  display: inline-block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 15px; font-style: italic;
+  color: var(--text-on-green); text-decoration: none;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid rgba(212, 184, 112, 0.35);
+  padding-bottom: 1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.footer-archive:hover { color: var(--gold-light); border-color: var(--gold-light); }
+.footer-archive-label {
+  display: block;
+  font-family: 'EB Garamond', serif; font-style: normal;
+  font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold-on-green); margin-bottom: 4px;
+}
+.footer-sub {
+  font-family: 'EB Garamond', 'Noto Serif JP', serif;
+  font-size: 12px; color: var(--text-on-green);
+  letter-spacing: 0.12em;
+  margin-top: 2rem;
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 600px) {
+  body::before, body::after,
+  .side-ornament { display: none; }
+  :root { --max-w: 100%; }
+}
+@media (max-width: 360px) {
+  .content-section { --pad-x: 1.25rem; padding: 3rem var(--pad-x); }
+  .info-row { grid-template-columns: 68px 1fr; }
+}
+
+/* 動きを抑える設定の利用者にはアニメーションを省略 */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  #invitation, #main, .sticker, .main-nav, .toc-arrow { transition: none; }
+  .sticker::after { animation: none; opacity: 0; }
+  #main { filter: none; transform: none; }
+}
+</style>
+<noscript><style>
+  #main { display: block; opacity: 1; filter: none; transform: none; }
+</style></noscript>
+</head>
+<body>
+
+<div class="side-ornament left" aria-hidden="true">
+  <div class="orn-line"></div>
+  <div class="orn-dot"></div>
+  <div class="orn-text">Academic Salon #02</div>
+  <div class="orn-dot"></div>
+  <div class="orn-line"></div>
+</div>
+<div class="side-ornament right" aria-hidden="true">
+  <div class="orn-line"></div>
+  <div class="orn-dot"></div>
+  <div class="orn-text">2026 · 12 · 5</div>
+  <div class="orn-dot"></div>
+  <div class="orn-line"></div>
+</div>
+
+<div id="wrapper">
+
+  <!-- INVITATION -->
+  <header id="invitation">
+    <div class="inv-top-rule" aria-hidden="true"></div>
+    <p class="inv-label">Invitation</p>
+    <h1 class="inv-title">招待状</h1>
+    <p class="inv-title-en">Academic Salon #02</p>
+    <div class="inv-divider" aria-hidden="true"><span></span><i>✦</i><span></span></div>
+    <p class="inv-welcome" lang="en">Welcome to Academic Salon.<br>We cordially look forward to your presence.</p>
+    <dl class="inv-meta">
+      <div class="inv-meta-item">
+        <dt>Date</dt>
+        <dd>2026年12月5日（土）</dd>
+      </div>
+      <div class="inv-meta-item">
+        <dt>Time</dt>
+        <dd>11:00 — 18:00</dd>
+      </div>
+      <div class="inv-meta-item">
+        <dt>Admission</dt>
+        <dd>無料 · 入退出自由</dd>
+      </div>
+    </dl>
+    <button type="button" class="sticker-btn" id="enterBtn">
+      <span class="sticker-flap" aria-hidden="true"></span>
+      <span class="sticker">
+        <svg class="sticker-svg" viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <path id="stickerPath" d="M50,50 m-38.5,0 a38.5,38.5 0 1,1 77,0 a38.5,38.5 0 1,1 -77,0"/>
+            <g id="stickerArt">
+              <circle cx="50" cy="50" r="45.6" fill="none" stroke="currentColor" stroke-width=".55"/>
+              <circle cx="50" cy="50" r="31" fill="none" stroke="currentColor" stroke-width=".6"/>
+              <text font-family="'EB Garamond', serif" font-size="6.4" fill="currentColor"><textPath href="#stickerPath" textLength="236" lengthAdjust="spacing">ACADEMIC SALON ✦ DEC 5 2026 ✦ NAGOYA ✦</textPath></text>
+              <text x="50" y="45.5" text-anchor="middle" font-family="'EB Garamond', serif" font-size="8" fill="currentColor">✦</text>
+              <text x="50" y="60.5" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-style="italic" font-weight="500" font-size="16" fill="currentColor">Open</text>
+            </g>
+          </defs>
+          <!-- 型押し：明るい線を0.55下にずらして重ね、紙に押し込んだような凹凸を出す -->
+          <use href="#stickerArt" class="sticker-hi" transform="translate(0 .55)"/>
+          <use href="#stickerArt" class="sticker-lo"/>
+        </svg>
+      </span>
+      <span class="sticker-label">招待状をひらく</span>
+    </button>
+    <div class="inv-bottom-rule" aria-hidden="true"></div>
+  </header>
+
+  <!-- MAIN -->
+  <main id="main" tabindex="-1">
+    <nav class="main-nav" aria-label="ページ内メニュー">
+      <a class="nav-brand" href="#main" aria-label="ページの先頭へ"><span aria-hidden="true">✦</span><i>#02</i></a>
+      <div class="nav-links"><a href="#information" class="active">概要</a><a href="#program">プログラム</a><a href="#access">アクセス</a></div>
+    </nav>
+
+    <!-- COVER -->
+    <div class="cover">
+      <div class="cover-frame">
+        <span class="cover-orn" aria-hidden="true">✦</span>
+        <p class="cover-label">Academic Salon #02</p>
+        <h2 class="cover-title">アカデミックサロン</h2>
+        <div class="cover-rule" aria-hidden="true"></div>
+        <p class="cover-meta">2026年12月5日（土）11:00 — 18:00<br>東海国立大学機構 Common Nexus</p>
+        <nav class="toc" aria-label="目次">
+          <p class="toc-label">Contents</p>
+          <a href="#information">
+            <span class="toc-en">Information</span>
+            <span class="toc-desc">開催概要と参加のご案内</span>
+            <span class="toc-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#program">
+            <span class="toc-en">Program</span>
+            <span class="toc-desc">当日の流れと発表のご紹介</span>
+            <span class="toc-arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#access">
+            <span class="toc-en">Access</span>
+            <span class="toc-desc">会場の詳細とアクセス情報</span>
+            <span class="toc-arrow" aria-hidden="true">→</span>
+          </a>
+        </nav>
+        <span class="cover-orn bottom" aria-hidden="true">✦</span>
+      </div>
+    </div>
+
+    <!-- INFORMATION -->
+    <section class="content-section" id="information" aria-labelledby="information-h">
+      <div class="sec-header">
+        <div class="sec-title"><h2 class="sec-en" id="information-h">Information</h2><p class="sec-ja">概要</p></div>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="info-intro">
+        <h3 class="info-intro-title">アカデミックサロン #02</h3>
+        <p class="info-intro-text">
+          さまざまな分野の研究者・学生・社会人が集い、知見や研究内容を共有するカジュアルな交流イベントです。自由な形式の発表を通じて、分野横断的な対話と交流をお楽しみください。
+        </p>
+        <div class="discord-block">
+          <p class="discord-note">
+            参加者同士の交流の場として、Discordサーバーをご用意しています。参加は任意ですので、ご都合に合わせて自由にご参加ください。
+          </p>
+          <a class="btn-discord" href="https://discord.gg/X7StFpwP5V" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.03.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+            サーバーに参加する
+          </a>
+        </div>
+      </div>
+
+      <dl class="info-list">
+        <div class="info-row">
+          <dt class="info-key">Date</dt>
+          <dd class="info-val">2026年12月5日（土）</dd>
+        </div>
+        <div class="info-row">
+          <dt class="info-key">Time</dt>
+          <dd class="info-val">
+            11:00 — 18:00
+            <div class="info-sub">開場 10:30 ／ 入退出自由</div>
+            <div class="cal-actions">
+              <button type="button" class="cal-btn" id="calGoogle">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 1v1H2a1 1 0 00-1 1v11a1 1 0 001 1h12a1 1 0 001-1V3a1 1 0 00-1-1h-2V1h-1v1H5V1H4zm0 3h8v1H4V4zm-2 3h12v7H2V7z"/></svg>
+                Googleカレンダーに追加
+              </button>
+              <button type="button" class="cal-btn outline" id="calIcs">
+                <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M7.5 1h1v8.3l2.6-2.6.7.7L8 11.2 4.2 7.4l.7-.7 2.6 2.6V1zM2 13h12v1H2v-1z"/></svg>
+                Apple / Outlook（.ics）
+              </button>
+            </div>
+          </dd>
+        </div>
+        <div class="info-row">
+          <dt class="info-key">Venue</dt>
+          <dd class="info-val">
+            東海国立大学機構<br>Common Nexus LOUNGE 1
+            <div class="info-sub">〒464-8601 愛知県名古屋市千種区不老町</div>
+          </dd>
+        </div>
+        <div class="info-row">
+          <dt class="info-key">Fee</dt>
+          <dd class="info-val">
+            参加費無料
+            <div class="info-sub">入退出自由です。ご都合のよい時間にお立ち寄りください。</div>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="content-section" id="program" aria-labelledby="program-h">
+      <div class="sec-header">
+        <div class="sec-title"><h2 class="sec-en" id="program-h">Program</h2><p class="sec-ja">プログラム</p></div>
+        <div class="sec-rule"></div>
+      </div>
+      <ul class="prog-legend" aria-label="凡例">
+        <li><span class="ldot" style="background:var(--green-dark)"></span>Event</li>
+        <li><span class="ldot" style="background:var(--green-mid)"></span>Presentation</li>
+        <li><span class="ldot" style="background:var(--gold-light)"></span>Round Table</li>
+        <li><span class="ldot" style="background:var(--gold)"></span>Closing Talk</li>
+        <li><span class="ldot" style="background:var(--cream-dark)"></span>Break</li>
+      </ul>
+      <ol class="prog-list" id="progList"></ol>
+      <p class="prog-note">※ 時間・内容は当日の進行により前後する場合があります。</p>
+    </section>
+
+    <!-- ACCESS -->
+    <section class="content-section" id="access" aria-labelledby="access-h">
+      <div class="sec-header">
+        <div class="sec-title"><h2 class="sec-en" id="access-h">Access</h2><p class="sec-ja">アクセス</p></div>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="map-embed">
+        <iframe title="会場の地図（東海国立大学機構 Common Nexus）" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3262.085931726991!2d136.9651036!3d35.15447760000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60037b0056b8a65d%3A0xbd13a3d21eca72ad!2z5p2x5rW35Zu956uL5aSn5a2m5qmf5qeLIENvbW1vbiBOZXh1c--8iENvbW9OZe-8iQ!5e0!3m2!1sja!2sjp!4v1776790605521!5m2!1sja!2sjp" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="venue-name">東海国立大学機構 Common Nexus LOUNGE 1</div>
+      <div class="venue-addr">〒464-8601 愛知県名古屋市千種区不老町 Common Nexus</div>
+      <a class="access-link" href="https://maps.app.goo.gl/J5mN9EdLjbpPjiPJ7" target="_blank" rel="noopener">
+        Google Maps で経路を見る ↗
+      </a>
+      <div class="transport-section">
+        <div class="transport-label">交通アクセス</div>
+        <div class="transport-item">市営地下鉄名城線「名古屋大学駅」直結（1番出口方面）</div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-logo">アカデミックサロン#02</div>
+      <div class="footer-rule"></div>
+      <a class="footer-archive" href="https://wanobo-my.github.io/academic-salon-01/?skip=true" target="_blank" rel="noopener">
+        <span class="footer-archive-label">Archive</span>
+        Academic Salon #01 ↗
+      </a>
+      <div class="footer-sub">&copy; 2026 アカデミックサロン企画チーム</div>
+    </footer>
+  </main>
+
+</div>
+
+<script>
+/* ───────── イベント情報（ここを書き換えれば各所に反映） ───────── */
+const EVENT = {
+  title: 'アカデミックサロン#02',
+  date: '2026-12-05',                  // 日本時間
+  startUTC: '20261205T020000Z',        // 11:00 JST
+  endUTC: '20261205T090000Z',          // 18:00 JST
+  location: '東海国立大学機構 Common Nexus LOUNGE 1, 〒464-8601 愛知県名古屋市千種区不老町',
+  details: 'さまざまな分野の研究者・学生・社会人が集い、知見や研究内容を共有するカジュアルな交流イベントです。参加費無料・入退出自由。',
+  url: 'https://wanobo-my.github.io/academic-salon-02/',
+};
+
+/* type: event / talk / roundtable / closing / break / none
+   no: 講演番号、sub: サブタイトル、speaker / aff: 登壇者と所属、tag: 種別ラベルの上書き */
+const programData = [
+  { time:'10:30', type:'none',       title:'開場' },
+  { time:'11:00', type:'event',      title:'オープニング' },
+  { time:'11:20', type:'talk', no:1, title:'物理定数は本当に「定数」か', sub:'―100億年前の宇宙の姿で確かめる―', speaker:'神田翔平', aff:'名古屋大学 理学研究科 M1' },
+  { time:'11:50', type:'talk', no:2, title:'お金を配れば解決するのか？', sub:'――法哲学から考える「分配」と「対等」', speaker:'長山昂平', aff:'名古屋大学 法学研究科 D2' },
+  { time:'12:20', type:'break',      title:'昼休憩', tag:'Lunch Break' },
+  { time:'13:20', type:'roundtable', title:'AI時代の学問知のあり方とは？', speaker:'モデレーター：西澤薫' },
+  { time:'14:20', type:'talk', no:3, title:'応用圏論：構文と意味の関係と種子と畑の関係の関係', speaker:'平山諒次', aff:'名古屋大学 多元数理科学研究科 M1' },
+  { time:'14:50', type:'talk', no:4, title:'文学をめぐる力関係と芸術的価値の創出', sub:'――戦後日本文学を中心に', speaker:'大矢玲菜', aff:'名古屋大学 人文学研究科 D1' },
+  { time:'15:40', type:'talk', no:5, title:'清酒醸造から見る微生物の産業利用', speaker:'大内朗宏', aff:'東京科学大学 医歯学総合研究科 D1' },
+  { time:'16:10', type:'talk', no:6, title:'あなたにとって「自分らしさ」とは？', sub:'―ジェンダーをめぐる社会的分断の解決に向けた認知科学的研究―', speaker:'水野佑佳', aff:'名古屋大学 情報学研究科 M2' },
+  { time:'17:00', type:'closing',    title:'クロージングトーク', speaker:'中島光一朗', aff:'筑波大学 計算科学研究センター 博士研究員' },
+  { time:'17:30', type:'break',      title:'自由交流', tag:'Networking' },
+  { time:'18:00', type:'none',       title:'終了' },
+];
+
+const typeLabel = { event:'Event', talk:'Presentation', roundtable:'Round Table', closing:'Closing Talk', break:'Break' };
+
+/* ───────── プログラム描画 ───────── */
+(function renderProgram() {
+  const list = document.getElementById('progList');
+  programData.forEach((d, i) => {
+    const next = programData[i + 1];
+    const li = document.createElement('li');
+    li.className = 'prog-item' + (d.type === 'none' || d.type === 'break' ? ' minor' : '');
+    li.dataset.start = d.time;
+    if (next) li.dataset.end = next.time;
+
+    const label = d.type === 'none' ? ''
+      : d.tag || typeLabel[d.type] + (d.no ? ' ' + String(d.no).padStart(2, '0') : '');
+    const speaker = d.speaker
+      ? `<div class="prog-spk">${d.speaker}${d.aff ? `<span class="spk-aff">（${d.aff}）</span>` : ''}</div>`
+      : '';
+    li.innerHTML = `
+      <div class="prog-time"><time>${d.time}</time></div>
+      <div class="prog-bar ${d.type}" aria-hidden="true"></div>
+      <div class="prog-body">
+        <div class="prog-head">${label ? `<span class="prog-type-tag ${d.type}">${label}</span>` : ''}</div>
+        <div class="prog-title-t">${d.title}</div>
+        ${d.sub ? `<div class="prog-subtitle">${d.sub}</div>` : ''}
+        ${speaker}
+      </div>`;
+    list.appendChild(li);
+  });
+})();
+
+/* ───────── 当日の「NOW」表示 ─────────
+   開催日（日本時間）に、進行中の項目をハイライトする。
+   動作確認用: ?now=2026-12-05T13:30 で任意の時刻を指定できる。 */
+const toMin = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
+
+function currentJST() {
+  const q = new URLSearchParams(location.search).get('now');
+  if (q && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(q)) {
+    return { ymd: q.slice(0, 10), min: toMin(q.slice(11)) };
+  }
+  const jst = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  return { ymd: jst.toISOString().slice(0, 10), min: jst.getUTCHours() * 60 + jst.getUTCMinutes() };
+}
+
+function updateNow() {
+  const now = currentJST();
+  const isEventDay = now.ymd === EVENT.date;
+  document.querySelectorAll('.prog-item').forEach(el => {
+    const on = isEventDay && !!el.dataset.end &&
+      now.min >= toMin(el.dataset.start) && now.min < toMin(el.dataset.end);
+    el.classList.toggle('is-now', on);
+    const head = el.querySelector('.prog-head');
+    const badge = head.querySelector('.now-badge');
+    if (on && !badge) {
+      head.insertAdjacentHTML('beforeend', '<span class="now-badge">NOW</span>');
+      el.setAttribute('aria-current', 'time');
+    } else if (!on && badge) {
+      badge.remove();
+      el.removeAttribute('aria-current');
+    }
+  });
+}
+updateNow();
+setInterval(updateNow, 60 * 1000);
+
+/* ───────── 招待状 → 本文 ───────── */
+const STORAGE_KEY = 'academicSalon02Entered'; // 第1回と同じドメインのため、回ごとに別キーにする
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const inv = document.getElementById('invitation');
+const main = document.getElementById('main');
+
+function storageGet() { try { return sessionStorage.getItem(STORAGE_KEY); } catch (e) { return null; } }
+function storageSet() { try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) {} }
+
+function scrollToHash() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const target = id && document.getElementById(id);
+  if (target) target.scrollIntoView();
+}
+
+function enterSite() {
+  storageSet();
+  inv.classList.add('exiting');
+  setTimeout(() => {
+    inv.style.display = 'none';
+    main.style.display = 'block';
+    window.scrollTo(0, 0);
+    requestAnimationFrame(() => {
+      main.classList.add('visible');
+      requestAnimationFrame(() => {
+        main.classList.add('revealed');
+        main.focus({ preventScroll: true });
+      });
+    });
+  }, reduceMotion ? 0 : 750);
+}
+document.getElementById('enterBtn').addEventListener('click', enterSite);
+
+// ①入場済み ②?skip=true ③#program などの直リンク のいずれかなら招待状を省略
+(function initView() {
+  const skip = new URLSearchParams(location.search).get('skip') === 'true';
+  if (storageGet() === 'true' || skip || location.hash) {
+    inv.style.display = 'none';
+    main.style.display = 'block';
+    main.classList.add('visible', 'revealed');
+    if (location.hash) requestAnimationFrame(scrollToHash);
+  }
+})();
+
+/* ───────── カレンダー追加 ───────── */
+function openLink(url) {
+  const a = Object.assign(document.createElement('a'), { href: url, target: '_blank', rel: 'noopener' });
+  document.body.appendChild(a); a.click(); a.remove();
+}
+
+document.getElementById('calGoogle').addEventListener('click', () => {
+  openLink('https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent(EVENT.title)
+    + '&dates=' + EVENT.startUTC + '/' + EVENT.endUTC
+    + '&location=' + encodeURIComponent(EVENT.location)
+    + '&details=' + encodeURIComponent(EVENT.details + '\n' + EVENT.url));
+});
+
+const icsEscape = s => s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+function icsFold(line) { // RFC 5545: 1行75オクテット以内で折り返す
+  const enc = new TextEncoder();
+  let out = '', bytes = 0;
+  for (const ch of line) {
+    const b = enc.encode(ch).length;
+    if (bytes + b > 74) { out += '\r\n '; bytes = 1; }
+    out += ch; bytes += b;
+  }
+  return out;
+}
+
+document.getElementById('calIcs').addEventListener('click', () => {
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  const ics = [
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'PRODID:-//Academic Salon//Academic Salon 02//JA',
+    'CALSCALE:GREGORIAN',
+    'BEGIN:VEVENT',
+    'UID:academic-salon-02@wanobo-my.github.io',
+    'DTSTAMP:' + stamp,
+    'DTSTART:' + EVENT.startUTC,
+    'DTEND:' + EVENT.endUTC,
+    'SUMMARY:' + icsEscape(EVENT.title),
+    'LOCATION:' + icsEscape(EVENT.location),
+    'DESCRIPTION:' + icsEscape(EVENT.details + '\n' + EVENT.url),
+    'URL:' + EVENT.url,
+    'END:VEVENT',
+    'END:VCALENDAR',
+  ].map(icsFold).join('\r\n') + '\r\n';
+  const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: 'academic-salon-02.ics' });
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+});
+
+/* ───────── ナビの現在地表示 ───────── */
+const navLinks = document.querySelectorAll('.main-nav a');
+const sectionObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' }); // 画面中央付近にあるセクションを現在地とする
+document.querySelectorAll('.content-section').forEach(s => sectionObserver.observe(s));
+
+/* 表紙（目次）を過ぎたら固定バーを出し、表紙に戻ったら隠す */
+const navBar = document.querySelector('.main-nav');
+const coverObserver = new IntersectionObserver(([e]) => {
+  const show = !e.isIntersecting && e.boundingClientRect.top < 0;
+  navBar.classList.toggle('show', show);
+  navBar.inert = !show; // 隠れている間はキーボード操作の対象から外す
+}); // 目次が画面の上に抜けきった時点で表示
+coverObserver.observe(document.querySelector('.toc'));
+</script>
+</body>
+</html>
